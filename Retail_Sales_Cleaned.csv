@@ -1,0 +1,241 @@
+Order_ID,Order_Date,Customer_ID,Product,Category,Region,Quantity,Unit_Price,Discount,Sales,Cost,Profit,Payment_Mode
+ORD1001,2025-01-03,CUST0082,Mechanical Keyboard,Electronics,East,3,2800,0.15,7140.0,5250,1890.0,UPI
+ORD1002,2025-02-03,CUST0004,Notebook Set,Stationery,North,1,320,0.2,256.0,130,126.0,Debit Card
+ORD1003,2025-03-20,CUST0032,Mechanical Keyboard,Electronics,East,4,2800,0.0,11200.0,7000,4200.0,Credit Card
+ORD1004,2025-04-23,CUST0018,Desk Lamp,Home & Office,East,2,1250,0.2,2000.0,1440,560.0,UPI
+ORD1005,2025-05-22,CUST0087,Backpack,Accessories,South,5,1650,0.05,7837.5,4500,3337.5,Cash on Delivery
+ORD1006,2025-06-13,CUST0012,USB-C Hub,Electronics,North,3,1450,0.0,4350.0,2550,1800.0,Cash on Delivery
+ORD1007,2025-07-24,CUST0055,Mechanical Keyboard,Electronics,South,4,2800,0.15,9520.0,7000,2520.0,UPI
+ORD1008,2025-08-19,CUST0004,Office Chair,Furniture,North,5,6200,0.15,26350.0,20500,5850.0,UPI
+ORD1009,2025-09-19,CUST0028,Mechanical Keyboard,Electronics,South,1,2800,0.1,2520.0,1750,770.0,Credit Card
+ORD1010,2025-10-14,CUST0065,Wireless Mouse,Electronics,East,1,650,0.1,585.0,360,225.0,Cash on Delivery
+ORD1011,2025-11-25,CUST0004,Notebook Set,Stationery,South,5,320,0.1,1440.0,650,790.0,Cash on Delivery
+ORD1012,2025-12-03,CUST0026,Desk Lamp,Home & Office,West,1,1250,0.15,1062.5,720,342.5,Cash on Delivery
+ORD1013,2025-01-09,CUST0054,USB-C Hub,Electronics,East,4,1450,0.05,5510.0,3400,2110.0,Credit Card
+ORD1014,2025-02-05,CUST0058,Mechanical Keyboard,Electronics,East,4,2800,0.05,10640.0,7000,3640.0,Cash on Delivery
+ORD1015,2025-03-21,CUST0036,Mechanical Keyboard,Electronics,,5,2800,0.05,13300.0,8750,4550.0,UPI
+ORD1016,2025-04-25,CUST0021,Laptop Stand,Accessories,North,4,950,0.0,3800.0,2080,1720.0,Net Banking
+ORD1017,2025-05-23,CUST0044,USB-C Hub,Electronics,West,1,1450,0.15,1232.5,850,382.5,Debit Card
+ORD1018,2025-06-22,CUST0020,Backpack,Accessories,South,4,1650,0.15,5610.0,3600,2010.0,Credit Card
+ORD1019,2025-07-16,CUST0044,Desk Lamp,Home & Office,East,3,1250,0.0,3750.0,2160,1590.0,UPI
+ORD1020,2025-08-07,CUST0012,Bluetooth Headphones,Electronics,South,4,1850,0.1,6660.0,4480,2180.0,Net Banking
+ORD1021,2025-09-24,CUST0013,Water Bottle,Lifestyle,North,4,550,0.1,1980.0,960,1020.0,Debit Card
+ORD1022,2025-10-16,CUST0045,Water Bottle,Lifestyle,North,3,550,0.05,1567.5,720,847.5,Cash on Delivery
+ORD1023,2025-11-17,CUST0034,Wireless Mouse,Electronics,South,3,650,0.1,1755.0,1080,675.0,UPI
+ORD1024,2025-12-27,CUST0059,Monitor,Electronics,North,2,11200,0.1,20160.0,16600,3560.0,Cash on Delivery
+ORD1025,2025-01-25,CUST0016,Laptop Stand,Accessories,South,4,950,0.1,3420.0,2080,1340.0,Net Banking
+ORD1026,2025-02-14,CUST0011,Mechanical Keyboard,Electronics,West,4,2800,0.05,10640.0,7000,3640.0,Cash on Delivery
+ORD1027,2025-03-12,CUST0038,Mechanical Keyboard,Electronics,South,3,2800,0.0,2800.0,1750,1050.0,Cash on Delivery
+ORD1028,2025-04-03,CUST0047,Bluetooth Headphones,Electronics,West,4,1850,0.1,6660.0,4480,2180.0,Cash on Delivery
+ORD1029,2025-05-20,CUST0025,Bluetooth Headphones,Electronics,West,3,1850,0.0,5550.0,3360,2190.0,UPI
+ORD1030,2025-06-14,CUST0006,Notebook Set,Stationery,South,3,320,0.05,912.0,390,522.0,Credit Card
+ORD1031,2025-07-07,CUST0038,Laptop Stand,Accessories,East,4,950,0.05,3610.0,2080,1530.0,UPI
+ORD1032,2025-08-26,CUST0030,Bluetooth Headphones,Electronics,South,,1850,0.2,1480.0,1120,360.0,UPI
+ORD1033,2025-09-10,CUST0049,Monitor,Electronics,South,4,11200,0.05,42560.0,33200,9360.0,Debit Card
+ORD1034,2025-10-21,CUST0059,Desk Organizer,Home & Office,South,4,780,0.1,2808.0,1560,1248.0,Debit Card
+ORD1035,2025-11-22,CUST0021,Desk Lamp,Home & Office,East,2,1250,0.2,2000.0,1440,560.0,Debit Card
+ORD1036,2025-12-04,CUST0046,Desk Lamp,Home & Office,East,2,1250,0.15,2125.0,1440,685.0,Credit Card
+ORD1037,2025-01-15,CUST0086,USB-C Hub,Electronics,South,5,1450,0.15,6162.5,4250,1912.5,Debit Card
+ORD1038,2025-02-14,CUST0090,Notebook Set,Stationery,East,3,320,0.1,864.0,390,474.0,UPI
+ORD1039,2025-03-04,CUST0078,Backpack,Accessories,North,4,1650,0.0,6600.0,3600,3000.0,Credit Card
+ORD1040,2025-04-21,CUST0069,Office Chair,Furniture,North,1,6200,0.1,5580.0,4100,1480.0,Credit Card
+ORD1041,2025-05-06,CUST0021,Laptop Stand,Accessories,East,1,950,0.0,950.0,520,430.0,Net Banking
+ORD1042,2025-06-05,CUST0049,Backpack,Accessories,West,1,1650,0.2,1320.0,900,420.0,Debit Card
+ORD1043,2025-07-27,CUST0082,Water Bottle,Lifestyle,South,2,550,0.1,990.0,480,510.0,Cash on Delivery
+ORD1044,2025-08-08,CUST0029,Wireless Mouse,Electronics,North,5,650,0.1,2925.0,1800,1125.0,Debit Card
+ORD1045,2025-09-13,,Mechanical Keyboard,Electronics,North,1,2800,0.1,2520.0,1750,770.0,Credit Card
+ORD1046,2025-10-19,CUST0005,Desk Lamp,Home & Office,South,5,1250,0.1,5625.0,3600,2025.0,Debit Card
+ORD1047,2025-11-15,CUST0052,Desk Lamp,Home & Office,West,2,1250,0.15,2125.0,1440,685.0,Debit Card
+ORD1048,2025-12-23,CUST0009,Desk Lamp,Home & Office,South,1,1250,0.2,1000.0,720,280.0,Credit Card
+ORD1049,2025-01-15,CUST0073,Bluetooth Headphones,Electronics,South,3,1850,0.0,5550.0,3360,2190.0,Debit Card
+ORD1050,2025-02-18,CUST0028,Notebook Set,Stationery,North,2,320,0.1,576.0,260,316.0,Net Banking
+ORD1051,2025-03-20,CUST0051,Notebook Set,Stationery,West,4,320,0.0,1280.0,520,760.0,Net Banking
+ORD1052,2025-04-17,CUST0019,Monitor,Electronics,West,2,11200,0.0,22400.0,16600,5800.0,Debit Card
+ORD1053,2025-05-04,CUST0018,Water Bottle,Lifestyle,East,2,550,0.15,935.0,480,455.0,Credit Card
+ORD1054,2025-06-13,CUST0072,Mechanical Keyboard,Electronics,West,2,2800,0.2,4480.0,3500,980.0,Cash on Delivery
+ORD1055,2025-07-18,CUST0034,Laptop Stand,Accessories,East,3,950,0.05,2707.5,1560,1147.5,Cash on Delivery
+ORD1056,2025-08-27,CUST0055,Desk Organizer,Home & Office,North,1,780,0.0,780.0,390,390.0,Cash on Delivery
+ORD1057,2025-09-09,CUST0052,Desk Lamp,Home & Office,West,5,1250,0.15,5312.5,3600,1712.5,Debit Card
+ORD1058,2025-10-03,CUST0029,Notebook Set,Stationery,West,5,320,0.15,1360.0,650,710.0,Credit Card
+ORD1059,2025-11-04,CUST0066,Water Bottle,Lifestyle,South,2,550,0.15,935.0,480,455.0,Net Banking
+ORD1060,2025-12-12,CUST0012,Office Chair,Furniture,West,1,6200,0.1,5580.0,4100,1480.0,UPI
+ORD1061,2025-01-01,CUST0015,Desk Organizer,Home & Office,West,2,780,0.0,1560.0,780,780.0,Credit Card
+ORD1062,2025-02-02,CUST0081,Mechanical Keyboard,Electronics,West,1,2800,0.0,2800.0,1750,1050.0,Credit Card
+ORD1063,2025-03-10,CUST0088,Backpack,Accessories,East,5,1650,,8250.0,4500,3750.0,Net Banking
+ORD1064,2025-04-08,CUST0077,Laptop Stand,Accessories,West,4,950,0.2,3040.0,2080,960.0,UPI
+ORD1065,2025-05-14,CUST0050,Water Bottle,Lifestyle,South,1,550,0.0,550.0,240,310.0,Net Banking
+ORD1066,2025-06-05,CUST0077,USB-C Hub,Electronics,South,1,1450,0.1,1305.0,850,455.0,Net Banking
+ORD1067,2025-07-27,CUST0068,Bluetooth Headphones,Electronics,East,3,1850,0.1,4995.0,3360,1635.0,Debit Card
+ORD1068,2025-08-21,CUST0071,Water Bottle,Lifestyle,South,1,550,1.25,467.5,240,227.5,UPI
+ORD1069,2025-09-01,CUST0088,Notebook Set,Stationery,North,4,320,0.0,1280.0,520,760.0,UPI
+ORD1070,2025-10-12,CUST0088,Bluetooth Headphones,Electronics,East,5,1850,0.05,8787.5,5600,3187.5,Cash on Delivery
+ORD1071,2025-11-27,CUST0035,Laptop Stand,Accessories,North,3,950,0.2,2280.0,1560,720.0,Debit Card
+ORD1072,2025-12-15,CUST0015,Laptop Stand,Accessories,West,5,950,0.15,4037.5,2600,1437.5,Debit Card
+ORD1073,2025-01-05,CUST0056,Backpack,Accessories,West,1,1650,0.0,1650.0,900,750.0,Credit Card
+ORD1074,2025-02-21,CUST0059,Desk Lamp,Home & Office,,5,1250,0.1,5625.0,3600,2025.0,UPI
+ORD1075,2025-03-05,CUST0034,Desk Organizer,Home & Office,East,5,780,0.1,3510.0,1950,1560.0,Cash on Delivery
+ORD1076,2025-04-18,CUST0023,Mechanical Keyboard,Electronics,West,1,2800,0.0,2800.0,1750,1050.0,Cash on Delivery
+ORD1077,2025-05-08,CUST0014,Mechanical Keyboard,Electronics,South,4,2800,0.05,10640.0,7000,3640.0,Debit Card
+ORD1078,2025-06-10,CUST0082,Water Bottle,Lifestyle,West,4,550,0.15,1870.0,960,910.0,Cash on Delivery
+ORD1079,2025-07-21,CUST0078,Backpack,Accessories,South,3,1650,0.05,4702.5,2700,2002.5,Credit Card
+ORD1080,2025-08-26,CUST0020,Desk Lamp,Home & Office,North,4,1250,0.15,4250.0,2880,1370.0,Debit Card
+ORD1081,2025-09-08,CUST0021,Desk Lamp,Home & Office,East,2,1250,0.05,2375.0,1440,935.0,Cash on Delivery
+ORD1082,2025-10-27,CUST0068,Notebook Set,Stationery,West,5,320,0.0,1600.0,650,950.0,UPI
+ORD1083,2025-11-24,CUST0077,Wireless Mouse,Electronics,South,3,650,0.2,1560.0,1080,480.0,Debit Card
+ORD1084,2025-12-09,CUST0063,Laptop Stand,Accessories,West,1,950,0.1,855.0,520,335.0,UPI
+ORD1085,2025-01-05,CUST0015,Laptop Stand,Accessories,East,1,950,0.0,950.0,520,430.0,Debit Card
+ORD1086,2025-02-15,CUST0040,Wireless Mouse,Electronics,East,1,650,0.0,650.0,360,290.0,Credit Card
+ORD1087,2025-03-23,CUST0008,Wireless Mouse,Electronics,South,3,650,0.1,1755.0,1080,675.0,Credit Card
+ORD1088,2025-04-22,CUST0073,Office Chair,Furniture,West,2,6200,0.1,11160.0,8200,2960.0,UPI
+ORD1089,2025-05-20,CUST0011,Monitor,Electronics,West,5,11200,0.0,56000.0,41500,14500.0,Net Banking
+ORD1090,2025-06-14,CUST0009,USB-C Hub,Electronics,West,2,1450,0.05,2755.0,1700,1055.0,Cash on Delivery
+ORD1091,2025-07-18,CUST0017,Water Bottle,Lifestyle,West,3,550,0.0,1650.0,720,930.0,Credit Card
+ORD1092,2025-08-01,CUST0085,Office Chair,Furniture,West,3,6200,0.0,18600.0,12300,6300.0,Net Banking
+ORD1093,2025-09-03,CUST0071,Monitor,Electronics,North,1,11200,0.2,8960.0,8300,660.0,Credit Card
+ORD1094,2025-10-19,CUST0034,Bluetooth Headphones,Electronics,West,5,1850,0.15,7862.5,5600,2262.5,Cash on Delivery
+ORD1095,2025-11-07,CUST0078,Desk Organizer,Home & Office,South,5,780,0.15,3315.0,1950,1365.0,Net Banking
+ORD1096,2025-12-17,CUST0028,Mechanical Keyboard,Electronics,East,1,2800,0.15,2380.0,1750,630.0,Cash on Delivery
+ORD1097,2025-01-27,CUST0089,Monitor,Electronics,West,3,11200,0.05,31920.0,24900,7020.0,Credit Card
+ORD1098,2025-02-19,CUST0040,Backpack,Accessories,North,2,1650,0.0,3300.0,1800,1500.0,Net Banking
+ORD1099,2025-03-12,CUST0086,Desk Lamp,Home & Office,North,,1250,0.05,3562.5,2160,1402.5,Debit Card
+ORD1100,2025-04-10,CUST0057,Office Chair,Furniture,East,2,6200,0.05,11780.0,8200,3580.0,Cash on Delivery
+ORD1101,2025-05-12,CUST0058,Office Chair,Furniture,North,4,6200,0.05,23560.0,16400,7160.0,UPI
+ORD1102,2025-06-22,CUST0032,Desk Organizer,Home & Office,East,5,780,0.1,3510.0,1950,1560.0,Credit Card
+ORD1103,2025-07-21,CUST0009,Laptop Stand,Accessories,South,3,950,0.15,2422.5,1560,862.5,Debit Card
+ORD1104,2025-08-14,CUST0003,Backpack,Accessories,North,5,1650,0.1,7425.0,4500,2925.0,Cash on Delivery
+ORD1105,2025-09-21,CUST0071,Backpack,Accessories,North,2,1650,0.1,2970.0,1800,1170.0,Credit Card
+ORD1106,2025-10-01,CUST0076,USB-C Hub,Electronics,East,4,1450,0.15,4930.0,3400,1530.0,Credit Card
+ORD1107,2025-11-25,CUST0001,Bluetooth Headphones,Electronics,West,4,1850,0.15,6290.0,4480,1810.0,UPI
+ORD1108,2025-12-16,CUST0081,Bluetooth Headphones,Electronics,East,5,1850,0.2,7400.0,5600,1800.0,UPI
+ORD1109,2025-01-05,CUST0030,Mechanical Keyboard,Electronics,South,3,2800,0.15,7140.0,5250,1890.0,UPI
+ORD1110,2025-02-27,CUST0005,Mechanical Keyboard,Electronics,West,5,2800,0.05,13300.0,8750,4550.0,Debit Card
+ORD1111,2025-03-20,CUST0010,Backpack,Accessories,North,1,1650,0.1,1485.0,900,585.0,Cash on Delivery
+ORD1112,2025-04-05,CUST0031,USB-C Hub,Electronics,West,3,1450,0.1,3915.0,2550,1365.0,Debit Card
+ORD1113,2025-05-13,CUST0086,Desk Lamp,Home & Office,East,3,1250,0.15,3187.5,2160,1027.5,Net Banking
+ORD1114,2025-06-25,CUST0028,Mechanical Keyboard,Electronics,East,3,2800,0.1,7560.0,5250,2310.0,Cash on Delivery
+ORD1115,2025-07-04,CUST0017,Desk Organizer,Home & Office,West,1,780,0.0,780.0,390,390.0,Cash on Delivery
+ORD1116,2025-08-20,CUST0074,Bluetooth Headphones,Electronics,South,4,1850,0.05,7030.0,4480,2550.0,Net Banking
+ORD1117,2025-09-25,CUST0032,Mechanical Keyboard,Electronics,North,4,2800,0.05,10640.0,7000,3640.0,Net Banking
+ORD1118,2025-10-20,CUST0053,Monitor,Electronics,West,4,11200,0.05,42560.0,33200,9360.0,Credit Card
+ORD1119,2025-11-22,CUST0013,Office Chair,Furniture,East,2,6200,0.05,11780.0,8200,3580.0,UPI
+ORD1120,2025-12-03,CUST0085,Desk Organizer,Home & Office,East,3,780,0.15,1989.0,1170,819.0,Net Banking
+ORD1121,2025-01-05,CUST0046,Water Bottle,Lifestyle,West,5,550,0.15,2337.5,1200,1137.5,Net Banking
+ORD1122,2025-02-17,CUST0053,Desk Lamp,Home & Office,North,2,1250,0.2,2000.0,1440,560.0,Net Banking
+ORD1123,2025-03-01,CUST0007,Notebook Set,Stationery,West,5,320,0.0,1600.0,650,950.0,UPI
+ORD1124,2025-04-08,CUST0008,Monitor,Electronics,West,4,11200,0.0,44800.0,33200,11600.0,Net Banking
+ORD1125,2025-05-13,CUST0044,Backpack,Accessories,North,4,1650,0.0,6600.0,3600,3000.0,UPI
+ORD1126,2025-06-03,CUST0032,Desk Lamp,Home & Office,East,5,1250,0.05,5937.5,3600,2337.5,Credit Card
+ORD1127,2025-07-27,CUST0025,Desk Lamp,Home & Office,South,3,1250,0.05,3562.5,2160,1402.5,Cash on Delivery
+ORD1128,2025-08-14,CUST0058,Desk Organizer,Home & Office,East,4,780,0.0,3120.0,1560,1560.0,Credit Card
+ORD1129,2025-09-11,CUST0055,Desk Organizer,Home & Office,North,5,780,0.05,3705.0,1950,1755.0,Credit Card
+ORD1130,2025-10-22,CUST0036,Monitor,Electronics,North,1,11200,0.2,8960.0,8300,660.0,Net Banking
+ORD1131,2025-11-01,CUST0032,Backpack,Accessories,North,4,1650,0.2,5280.0,3600,1680.0,UPI
+ORD1132,2025-12-24,,Wireless Mouse,Electronics,North,2,650,0.15,1105.0,720,385.0,Cash on Delivery
+ORD1133,2025-01-22,CUST0013,USB-C Hub,Electronics,North,5,1450,0.1,6525.0,4250,2275.0,UPI
+ORD1134,2025-02-25,CUST0084,Wireless Mouse,Electronics,North,1,650,0.0,650.0,360,290.0,Cash on Delivery
+ORD1135,2025-03-23,CUST0002,Backpack,Accessories,West,5,1650,0.05,7837.5,4500,3337.5,UPI
+ORD1136,2025-04-08,CUST0031,Monitor,Electronics,North,1,11200,0.15,9520.0,8300,1220.0,Credit Card
+ORD1137,2025-05-27,CUST0053,Desk Organizer,Home & Office,North,4,780,0.1,2808.0,1560,1248.0,Net Banking
+ORD1138,2025-06-23,CUST0062,Monitor,Electronics,South,1,11200,0.0,11200.0,8300,2900.0,Credit Card
+ORD1139,2025-07-04,CUST0052,Bluetooth Headphones,Electronics,East,3,1850,0.15,4717.5,3360,1357.5,UPI
+ORD1140,2025-08-15,CUST0022,Backpack,Accessories,North,5,1650,0.0,8250.0,4500,3750.0,Net Banking
+ORD1141,2025-09-22,CUST0001,Notebook Set,Stationery,North,1,320,0.05,304.0,130,174.0,Net Banking
+ORD1142,2025-10-03,CUST0034,Notebook Set,Stationery,East,5,320,0.1,1440.0,650,790.0,Net Banking
+ORD1143,2025-11-14,CUST0037,Wireless Mouse,Electronics,North,4,650,0.2,2080.0,1440,640.0,Net Banking
+ORD1144,2025-12-13,CUST0090,Notebook Set,Stationery,South,1,320,0.1,288.0,130,158.0,Cash on Delivery
+ORD1145,2025-01-11,CUST0085,Desk Organizer,Home & Office,East,3,780,0.15,1989.0,1170,819.0,Net Banking
+ORD1146,2025-02-07,CUST0020,Backpack,Accessories,West,3,1650,0.0,4950.0,2700,2250.0,Credit Card
+ORD1147,2025-03-07,CUST0038,Desk Organizer,Home & Office,East,2,780,0.1,1404.0,780,624.0,Credit Card
+ORD1148,2025-04-15,CUST0008,Notebook Set,Stationery,South,4,320,0.2,1024.0,520,504.0,Cash on Delivery
+ORD1149,2025-05-05,CUST0070,Bluetooth Headphones,Electronics,South,3,1850,0.05,5272.5,3360,1912.5,UPI
+ORD1150,2025-06-25,CUST0041,Desk Lamp,Home & Office,North,1,1250,0.0,1250.0,720,530.0,UPI
+ORD1151,2025-07-26,CUST0007,Laptop Stand,Accessories,North,2,950,0.05,1805.0,1040,765.0,Cash on Delivery
+ORD1152,2025-08-22,CUST0062,Backpack,Accessories,South,4,1650,0.05,6270.0,3600,2670.0,Cash on Delivery
+ORD1153,2025-09-05,CUST0068,Office Chair,Furniture,West,2,6200,0.1,11160.0,8200,2960.0,Credit Card
+ORD1154,2025-10-17,CUST0008,Laptop Stand,Accessories,West,1,950,0.05,902.5,520,382.5,Cash on Delivery
+ORD1155,2025-11-13,CUST0011,Desk Lamp,Home & Office,North,2,1250,0.15,2125.0,1440,685.0,Credit Card
+ORD1156,2025-12-16,CUST0009,Notebook Set,Stationery,East,4,320,0.1,1152.0,520,632.0,Cash on Delivery
+ORD1157,2025-01-07,CUST0009,Mechanical Keyboard,Electronics,,3,2800,0.05,7980.0,5250,2730.0,Credit Card
+ORD1158,2025-02-15,CUST0052,Backpack,Accessories,East,2,1650,0.1,2970.0,1800,1170.0,UPI
+ORD1159,2025-03-22,CUST0073,Notebook Set,Stationery,East,5,320,0.2,1280.0,650,630.0,Credit Card
+ORD1160,2025-04-23,CUST0075,Water Bottle,Lifestyle,East,3,550,0.15,1402.5,720,682.5,Cash on Delivery
+ORD1161,2025-05-07,CUST0006,Laptop Stand,Accessories,East,5,950,0.1,4275.0,2600,1675.0,Cash on Delivery
+ORD1162,2025-06-02,CUST0011,Bluetooth Headphones,Electronics,North,1,1850,0.15,1572.5,1120,452.5,Net Banking
+ORD1163,2025-07-23,CUST0085,Wireless Mouse,Electronics,North,2,650,0.05,1235.0,720,515.0,Cash on Delivery
+ORD1164,2025-08-14,CUST0073,USB-C Hub,Electronics,East,2,1450,0.15,2465.0,1700,765.0,Cash on Delivery
+ORD1165,2025-09-25,CUST0041,Wireless Mouse,Electronics,South,5,650,0.15,2762.5,1800,962.5,Debit Card
+ORD1166,2025-10-12,CUST0027,Office Chair,Furniture,East,1,6200,0.1,5580.0,4100,1480.0,Debit Card
+ORD1167,2025-11-19,CUST0031,Bluetooth Headphones,Electronics,East,2,1850,0.2,2960.0,2240,720.0,Debit Card
+ORD1168,2025-12-13,CUST0051,Mechanical Keyboard,Electronics,South,2,2800,0.15,4760.0,3500,1260.0,Credit Card
+ORD1169,2025-01-21,CUST0086,Office Chair,Furniture,West,4,6200,0.0,24800.0,16400,8400.0,Debit Card
+ORD1170,2025-02-19,CUST0059,USB-C Hub,Electronics,West,3,1450,0.0,4350.0,2550,1800.0,Debit Card
+ORD1171,2025-03-20,CUST0010,Bluetooth Headphones,Electronics,South,5,1850,0.2,7400.0,5600,1800.0,UPI
+ORD1172,2025-04-26,CUST0059,Water Bottle,Lifestyle,North,5,550,0.2,2200.0,1200,1000.0,Cash on Delivery
+ORD1173,2025-05-18,CUST0073,Bluetooth Headphones,Electronics,South,3,1850,0.05,5272.5,3360,1912.5,UPI
+ORD1174,2025-06-09,CUST0010,Wireless Mouse,Electronics,West,4,650,0.05,2470.0,1440,1030.0,Cash on Delivery
+ORD1175,2025-07-13,CUST0028,Desk Lamp,Home & Office,West,1,1250,0.0,1250.0,720,530.0,Cash on Delivery
+ORD1176,2025-08-07,CUST0034,Monitor,Electronics,West,1,11200,0.05,10640.0,8300,2340.0,Credit Card
+ORD1177,2025-09-06,CUST0045,Laptop Stand,Accessories,North,3,950,0.1,2565.0,1560,1005.0,UPI
+ORD1178,2025-10-20,CUST0032,Desk Lamp,Home & Office,North,1,1250,0.05,1187.5,720,467.5,Debit Card
+ORD1179,2025-11-23,CUST0037,Monitor,Electronics,West,4,11200,0.15,38080.0,33200,4880.0,Credit Card
+ORD1180,2025-12-22,CUST0057,Mechanical Keyboard,Electronics,East,1,2800,,2380.0,1750,630.0,Cash on Delivery
+ORD1181,2025-01-24,CUST0039,Office Chair,Furniture,West,5,6200,0.1,27900.0,20500,7400.0,Cash on Delivery
+ORD1182,2025-02-15,CUST0084,Mechanical Keyboard,Electronics,East,5,2800,0.1,12600.0,8750,3850.0,Cash on Delivery
+ORD1183,2025-03-12,CUST0002,Monitor,Electronics,South,3,11200,0.15,28560.0,24900,3660.0,Cash on Delivery
+ORD1184,2025-04-11,CUST0039,Office Chair,Furniture,East,-2,6200,0.1,16740.0,12300,4440.0,UPI
+ORD1185,2025-05-14,CUST0018,Bluetooth Headphones,Electronics,North,2,1850,0.15,3145.0,2240,905.0,Debit Card
+ORD1186,2025-06-17,CUST0015,Backpack,Accessories,South,1,1650,0.05,1567.5,900,667.5,UPI
+ORD1187,2025-07-09,CUST0071,USB-C Hub,Electronics,South,1,1450,0.2,1160.0,850,310.0,Credit Card
+ORD1188,2025-08-19,CUST0035,Desk Lamp,Home & Office,South,2,1250,0.1,2250.0,1440,810.0,Debit Card
+ORD1189,2025-09-16,CUST0078,Wireless Mouse,Electronics,South,2,650,0.1,1170.0,720,450.0,Credit Card
+ORD1190,2025-10-15,CUST0044,Backpack,Accessories,East,5,1650,0.1,7425.0,4500,2925.0,Credit Card
+ORD1191,2025-11-24,CUST0088,Desk Lamp,Home & Office,West,4,1250,0.15,4250.0,2880,1370.0,Debit Card
+ORD1192,2025-12-08,CUST0065,Desk Organizer,Home & Office,East,4,780,0.05,2964.0,1560,1404.0,Net Banking
+ORD1193,2025-01-14,CUST0033,Notebook Set,Stationery,West,3,320,0.1,864.0,390,474.0,UPI
+ORD1194,2025-02-26,CUST0012,Backpack,Accessories,South,5,1650,0.2,6600.0,4500,2100.0,Net Banking
+ORD1195,2025-03-05,CUST0036,Laptop Stand,Accessories,West,4,950,0.15,3230.0,2080,1150.0,UPI
+ORD1196,2025-04-18,CUST0001,Office Chair,Furniture,North,1,6200,0.0,6200.0,4100,2100.0,Debit Card
+ORD1197,2025-05-14,CUST0017,Mechanical Keyboard,Electronics,West,3,2800,0.2,6720.0,5250,1470.0,Debit Card
+ORD1198,2025-06-24,CUST0021,Desk Lamp,Home & Office,South,5,1250,0.05,5937.5,3600,2337.5,Net Banking
+ORD1199,2025-07-02,CUST0071,Mechanical Keyboard,Electronics,East,1,2800,0.1,,1750,770.0,Net Banking
+ORD1200,2025-08-15,CUST0072,Mechanical Keyboard,Electronics,South,5,2800,0.15,11900.0,8750,3150.0,UPI
+ORD1201,2025-09-07,CUST0015,Wireless Mouse,Electronics,North,2,650,0.0,1300.0,720,580.0,UPI
+ORD1202,2025-10-10,CUST0089,Bluetooth Headphones,Electronics,West,4,1850,0.1,6660.0,4480,2180.0,Credit Card
+ORD1203,2025-11-18,CUST0070,Mechanical Keyboard,Electronics,North,5,2800,0.2,11200.0,8750,2450.0,UPI
+ORD1204,2025-12-11,CUST0048,Wireless Mouse,Electronics,West,2,650,0.2,1040.0,720,320.0,Cash on Delivery
+ORD1205,2025-01-12,CUST0071,Wireless Mouse,Electronics,West,3,650,0.1,1755.0,1080,675.0,Credit Card
+ORD1206,2025-02-15,CUST0056,Wireless Mouse,Electronics,West,3,650,0.15,1657.5,1080,577.5,Credit Card
+ORD1207,2025-03-17,CUST0006,Notebook Set,Stationery,South,2,320,0.15,544.0,260,284.0,Debit Card
+ORD1208,2025-04-15,CUST0047,Office Chair,Furniture,West,,6200,0.05,29450.0,20500,8950.0,UPI
+ORD1209,2025-05-20,CUST0046,Backpack,Accessories,South,2,1650,0.05,3135.0,1800,1335.0,Credit Card
+ORD1210,2025-06-15,CUST0088,Monitor,Electronics,West,1,11200,0.0,11200.0,8300,2900.0,Credit Card
+ORD1211,2025-07-19,CUST0086,Office Chair,Furniture,South,4,6200,0.15,21080.0,16400,4680.0,UPI
+ORD1212,2025-08-15,CUST0046,Desk Organizer,Home & Office,East,2,780,0.05,1482.0,780,702.0,Cash on Delivery
+ORD1213,2025-09-15,CUST0053,Bluetooth Headphones,Electronics,North,3,1850,0.2,4440.0,3360,1080.0,Cash on Delivery
+ORD1214,2025-10-24,CUST0020,Notebook Set,Stationery,East,3,320,0.05,912.0,390,522.0,Credit Card
+ORD1215,,CUST0021,Monitor,Electronics,North,3,11200,0.1,30240.0,24900,5340.0,Credit Card
+ORD1216,2025-12-03,CUST0053,Wireless Mouse,Electronics,South,2,650,0.15,1105.0,720,385.0,UPI
+ORD1217,2025-01-27,CUST0023,Backpack,Accessories,West,2,1650,0.05,3135.0,1800,1335.0,Debit Card
+ORD1218,2025-02-24,CUST0053,Desk Organizer,Home & Office,West,4,780,0.1,2808.0,1560,1248.0,Credit Card
+ORD1219,2025-03-27,CUST0035,Laptop Stand,Accessories,South,5,950,0.05,4512.5,2600,1912.5,Credit Card
+ORD1220,2025-04-16,CUST0090,Laptop Stand,Accessories,West,5,950,0.1,4275.0,2600,1675.0,UPI
+ORD1221,2025-05-27,CUST0049,Notebook Set,Stationery,North,3,320,0.1,864.0,390,474.0,UPI
+ORD1222,2025-06-01,CUST0061,Laptop Stand,Accessories,West,2,950,0.05,1805.0,1040,765.0,Credit Card
+ORD1223,2025-07-05,CUST0026,Bluetooth Headphones,Electronics,South,5,1850,0.05,8787.5,5600,3187.5,Net Banking
+ORD1224,2025-08-02,CUST0045,Water Bottle,Lifestyle,South,4,550,0.15,1870.0,960,910.0,Debit Card
+ORD1225,2025-09-18,CUST0030,Desk Lamp,Home & Office,West,3,1250,0.2,3000.0,2160,840.0,Credit Card
+ORD1226,2025-10-16,CUST0004,Notebook Set,Stationery,South,5,320,0.15,1360.0,650,710.0,Credit Card
+ORD1227,2025-11-08,CUST0052,Mechanical Keyboard,Electronics,North,1,2800,0.05,2660.0,1750,910.0,Debit Card
+ORD1228,2025-12-12,CUST0036,Backpack,Accessories,South,5,1650,0.1,7425.0,4500,2925.0,UPI
+ORD1229,2025-01-04,CUST0036,Wireless Mouse,Electronics,West,5,650,0.0,3250.0,1800,1450.0,Debit Card
+ORD1230,2025-02-08,CUST0083,Wireless Mouse,Electronics,North,2,650,0.0,1300.0,720,580.0,Cash on Delivery
+ORD1231,2025-03-27,CUST0052,Desk Lamp,Home & Office,South,3,1250,0.05,3562.5,2160,1402.5,Cash on Delivery
+ORD1232,2025-04-02,CUST0043,Wireless Mouse,Electronics,West,1,650,0.05,617.5,360,257.5,UPI
+ORD1233,2025-05-21,CUST0015,Wireless Mouse,Electronics,West,4,650,0.0,2600.0,1440,1160.0,Debit Card
+ORD1234,2025-06-27,CUST0023,Laptop Stand,Accessories,South,2,950,0.05,1805.0,1040,765.0,Cash on Delivery
+ORD1235,2025-07-05,CUST0034,Wireless Mouse,Electronics,South,1,650,0.15,552.5,360,192.5,UPI
+ORD1236,2025-08-05,CUST0014,Wireless Mouse,Electronics,North,3,650,0.1,1755.0,1080,675.0,Cash on Delivery
+ORD1237,2025-09-01,CUST0056,Laptop Stand,Accessories,South,3,950,0.15,2422.5,1560,862.5,Debit Card
+ORD1238,2025-10-13,CUST0041,Monitor,Electronics,East,2,11200,0.05,21280.0,16600,4680.0,Net Banking
+ORD1239,2025-11-17,CUST0078,USB-C Hub,Electronics,West,3,1450,0.1,3915.0,2550,1365.0,Cash on Delivery
+ORD1240,2025-12-21,CUST0015,Laptop Stand,Accessories,North,5,950,0.15,4037.5,2600,1437.5,Net Banking
